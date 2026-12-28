@@ -1951,16 +1951,7 @@ function openPromptPage() {
   promptPage.classList.add("active");
 
    
-   /* GOATCOUNTER — OPEN PROMPT GENERATOR */
-   if (window.goatcounter && window.goatcounter.count) {
-  window.goatcounter.count({
-    path: "open-prompt-generator",
-    title: "Prompt generator opened",
-    event: true
-  });
-}
-
-  window.scrollTo({
+    window.scrollTo({
     top: 0,
     behavior: "instant"
   });
